@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+backend/.env
+backend/getToken.js
+backend/request.http
+frontend/node_modules/
+frontend/dist/

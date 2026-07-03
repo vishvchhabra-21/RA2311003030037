@@ -13,6 +13,7 @@ This project fetches campus notifications from the given API and displays them i
 
 ## Features
 
+
 - Fetch notifications from backend
 - Filter notifications by type
 - Sort notifications by latest or oldest timestamp
@@ -31,6 +32,7 @@ Backend runs on:
 ```text
 http://127.0.0.1:5000
 ```
+
 
 ## Frontend Setup
 

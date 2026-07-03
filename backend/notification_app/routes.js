@@ -9,6 +9,7 @@ let notifications = [];
 
 router.get("/notifications", async (req, res) => {
   try {
+    
     log("backend", "info", "controller", "Notification request started");
 
     const response = await axios.get(
@@ -19,6 +20,7 @@ router.get("/notifications", async (req, res) => {
         },
       }
     );
+    
 
     notifications = response.data.notifications;
     log("backend", "info", "controller", "Notifications fetched");
